@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luisa Garcia-B. | Marketing &amp; Social Media Executive</title>
+  <meta name="claude:search" content="Personal marketing portfolio for Luisa Garcia-B., a bilingual English/Spanish social media and content marketing executive based in London. Features interactive sections: hero with rope physics lanyard badge, tote bag navigation, case studies with lightbox, animated stats, R data projects, skills, timeline experience, and contact. Toggle between English and Spanish with the language button.">
+  <meta name="description" content="London-based marketing and social media executive. Content strategy, copywriting and social media, backed by data. Bilingual English/Spanish.">
+
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website">
+  <meta property="og:title"       content="Luisa Garcia-B. | Marketing &amp; Social Media Executive">
+  <meta property="og:description" content="London-based marketing and social media executive. Content strategy, copywriting and social media, backed by data. Bilingual English/Spanish.">
+  <meta property="og:image"       content="images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height"content="630">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="Luisa Garcia-B. | Marketing &amp; Social Media Executive">
+  <meta name="twitter:description" content="London-based marketing and social media executive. Content strategy, copywriting and social media, backed by data. Bilingual English/Spanish.">
+  <meta name="twitter:image"       content="images/og-image.jpg">
+
+  <!-- Favicon: LG monogram, cream on burgundy -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%236B1E2E'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='Georgia%2C serif' font-style='italic' font-size='14' fill='%23FBF4EA'%3ELG%3C/text%3E%3C/svg%3E">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════
+     NAVIGATION
+══════════════════════════════════════════════════════════ -->
+<nav id="main-nav" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo" aria-label="Home">Luisa Garcia-B.</a>
+
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <div class="nav-links" id="nav-links-desktop" role="list"></div>
+
+    <div class="nav-actions">
+      <button class="lang-toggle" id="lang-toggle" aria-label="Switch language">
+        <span class="lang-opt" data-lang="en">EN</span>
+        <span class="lang-sep">|</span>
+        <span class="lang-opt" data-lang="es">ES</span>
+      </button>
+      <a href="#" class="btn btn-sm btn-cv" id="cv-btn" target="_blank" rel="noopener" data-t="nav.cvButton">Download CV</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile menu overlay -->
+<div id="mobile-menu" aria-hidden="true">
+  <button class="mobile-close" id="mobile-close" aria-label="Close menu">✕</button>
+  <div class="mobile-links" id="mobile-links"></div>
+  <div class="mobile-actions">
+    <button class="lang-toggle lang-toggle--mobile" id="lang-toggle-mobile" aria-label="Switch language">
+      <span class="lang-opt" data-lang="en">EN</span>
+      <span class="lang-sep">|</span>
+      <span class="lang-opt" data-lang="es">ES</span>
+    </button>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════
+     HERO (id="home")
+══════════════════════════════════════════════════════════ -->
+<section id="home" class="section-hero">
+  <canvas id="rope-canvas" aria-hidden="true"></canvas>
+
+  <div class="hero-content">
+    <p  class="hero-greeting" data-t="hero.greeting">HI, I'M</p>
+    <h1 class="hero-name">Luisa Garcia-B.</h1>
+    <p  class="hero-tagline" data-t="hero.tagline">Social media &amp; content marketer who actually reads the numbers.</p>
+    <div class="hero-btns">
+      <a href="#work"    class="btn btn-cream"         data-t="hero.btn1">See my work</a>
+      <a href="#contact" class="btn btn-cream-outline"  data-t="hero.btn2">Get in touch</a>
+    </div>
+  </div>
+
+  <div id="badge-wrap" aria-label="Interactive ID badge – drag or click to flip">
+    <div id="badge" tabindex="0" role="button" aria-label="Flip ID badge">
+      <div class="badge-face badge-front">
+        <div class="badge-hole-wrap"><div class="badge-hole"></div></div>
+        <div class="badge-field">
+          <span class="badge-label" data-t="badge.nameLabel">NAME</span>
+          <span class="badge-value script" data-t="badge.name">Luisa Garcia-B.</span>
+        </div>
+        <div class="badge-photo-wrap">
+          <div class="img-wrap" data-file="headshot.jpg">
+            <img id="badge-headshot" src="images/headshot.jpg" alt="Luisa Garcia-B." loading="eager">
+          </div>
+        </div>
+        <div class="badge-field">
+          <span class="badge-label" data-t="badge.roleLabel">ROLE</span>
+          <span class="badge-value small" data-t="badge.role">Marketing &amp; Social Media Executive</span>
+        </div>
+        <div class="badge-field">
+          <span class="badge-label" data-t="badge.locationLabel">LOCATION</span>
+          <span class="badge-value small" data-t="badge.location">London, UK</span>
+        </div>
+        <div class="badge-bottom">
+          <div class="badge-barcode" aria-hidden="true"><div class="barcode-lines"></div></div>
+          <div class="badge-pill" data-t="badge.openToWork">Open to work</div>
+        </div>
+      </div>
+
+      <div class="badge-face badge-back">
+        <div class="badge-hole-wrap"><div class="badge-hole"></div></div>
+        <p class="badge-back-title script" data-t="badge.backTitle">Let's talk</p>
+        <a id="badge-email-btn"  class="btn btn-cream" data-t="badge.backEmail">Email me</a>
+        <a id="badge-li-btn"     class="btn btn-cream" data-t="badge.backLinkedIn" href="#" target="_blank" rel="noopener">LinkedIn</a>
+        <a id="badge-cv-btn"     class="btn btn-cream" data-t="badge.backCV"       href="#" target="_blank" rel="noopener">Download CV</a>
+        <p class="badge-flip-hint" data-t="badge.backFlipHint">Tap to flip back</p>
+      </div>
+    </div>
+    <p class="drag-hint" id="drag-hint" data-t="hero.dragHint" aria-hidden="true">drag me ↓</p>
+  </div>
+
+  <!-- decorative arrow -->
+  <svg class="hero-arrow" aria-hidden="true" width="80" height="60" viewBox="0 0 80 60" fill="none">
+    <path d="M10 10 Q 30 5, 50 30 Q 65 48, 72 52" stroke="var(--cream)" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M65 48 L72 52 L68 44" stroke="var(--cream)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     EXPLORE / BAG (id="explore")
+══════════════════════════════════════════════════════════ -->
+<section id="explore" class="section-explore">
+  <h2 class="section-script-only" data-t="bag.title">Explore My Portfolio</h2>
+
+  <div class="bag-stage" id="bag-stage">
+    <!-- Bag items rendered by JS -->
+    <div class="bag-tote-wrap" id="bag-tote-wrap">
+      <div class="img-wrap img-wrap--round" data-file="bag-tote.png" style="width:260px;height:260px;">
+        <img id="bag-img" src="images/bag-tote.png" alt="tote bag" loading="lazy">
+      </div>
+    </div>
+    <svg id="bag-arrows" class="bag-arrows" aria-hidden="true"></svg>
+    <div id="bag-items" class="bag-items"></div>
+  </div>
+
+  <!-- Mobile grid (shown instead of stage on small screens) -->
+  <div id="bag-grid" class="bag-grid"></div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     THE WORK (id="work")
+══════════════════════════════════════════════════════════ -->
+<section id="work" class="section-work">
+
+  <!-- Collage / moodboard (id="collage") -->
+  <div id="collage" class="subsection-collage">
+    <div class="container">
+      <div class="section-heading">
+        <span class="heading-serif" data-t="ui.collageSerif">STRATEGY WITHOUT EXECUTION IS JUST A</span>
+        <span class="heading-script" data-t="ui.collageScript">PowerPoint.</span>
+      </div>
+      <p class="collage-intro" data-t="ui.collageIntro">I also make the actual things: posts, captions, posters, newsletters and content calendars.</p>
+      <div class="collage-controls">
+        <button class="btn btn-outline-sm" id="collage-shuffle" data-t="ui.collageShuffle">Shuffle</button>
+        <button class="btn btn-outline-sm" id="collage-reset"   data-t="ui.collageReset">Reset</button>
+      </div>
+    </div>
+    <div id="collage-stage" class="collage-stage" aria-label="Interactive moodboard"></div>
+    <div id="edit-banner" class="edit-banner" hidden>
+      <span data-t="ui.editMode">Edit mode</span>
+      <button class="btn btn-cream btn-sm" id="copy-layout" data-t="ui.copyLayout">Copy layout</button>
+    </div>
+  </div>
+
+  <!-- Case studies -->
+  <div class="subsection-cases">
+    <div class="container">
+      <div class="section-heading">
+        <span class="heading-serif" data-t="ui.workSerif">THE</span>
+        <span class="heading-script" data-t="ui.workScript">work</span>
+      </div>
+      <div id="case-grid" class="case-grid"></div>
+    </div>
+  </div>
+
+  <!-- Phone mockup -->
+  <div class="subsection-phone">
+    <div class="container">
+      <div class="section-heading">
+        <span class="heading-serif" data-t="ui.feedSerif">A PEEK AT THE</span>
+        <span class="heading-script" data-t="ui.feedScript">feed</span>
+      </div>
+      <div class="phone-layout">
+        <div class="phone-left">
+          <div class="phone-tabs" id="phone-tabs"></div>
+          <div class="phone-frame" role="presentation">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="phone-header" id="phone-header"></div>
+              <div class="phone-feed"   id="phone-feed"></div>
+            </div>
+          </div>
+        </div>
+        <div class="phone-points" id="phone-points"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     NUMBERS (id="numbers")
+══════════════════════════════════════════════════════════ -->
+<section id="numbers" class="section-numbers">
+  <div class="container">
+    <div class="section-heading section-heading--light">
+      <span class="heading-serif" data-t="ui.numbersSerif">THE NUMBERS</span>
+      <span class="heading-script heading-script--gold" data-t="ui.numbersScript">speak</span>
+    </div>
+    <div id="numbers-grid" class="numbers-grid"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     DATA PROJECTS (id="data")
+══════════════════════════════════════════════════════════ -->
+<section id="data" class="section-data">
+  <div class="container">
+    <div class="section-heading">
+      <span class="heading-serif" data-t="ui.dataSerif">THE DATA BEHIND THE</span>
+      <span class="heading-script" data-t="ui.dataScript">content</span>
+    </div>
+    <p class="section-intro" data-t="ui.dataIntro">I don't just post – I measure. Here's some of my analysis work in R Studio.</p>
+    <div id="data-grid" class="data-grid"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     ABOUT + SKILLS (id="about")
+══════════════════════════════════════════════════════════ -->
+<section id="about" class="section-about">
+  <div class="container">
+    <div class="section-heading">
+      <span class="heading-serif" data-t="ui.aboutSerif">WHY</span>
+      <span class="heading-script" data-t="ui.aboutScript">me</span>
+    </div>
+    <div class="about-layout">
+      <div class="about-left">
+        <div class="about-photo polaroid">
+          <div class="img-wrap" data-file="about-london.jpg" style="width:100%;padding-top:125%;">
+            <img src="images/about-london.jpg" alt="Luisa in London" loading="lazy">
+          </div>
+        </div>
+      </div>
+      <div class="about-right">
+        <p class="about-statement" data-t="about.statement">I plan, write and design content that people engage with, then check the data to see what's working.</p>
+        <p class="about-bio" data-t="about.bio">I grew up in Guatemala and have worked across a digital agency, a startup and a research lab.</p>
+        <div id="about-cards" class="about-cards"></div>
+      </div>
+    </div>
+
+    <!-- Skills (id="skills") -->
+    <div id="skills" class="skills-section">
+      <div class="section-heading">
+        <span class="heading-serif" data-t="ui.skillsSerif">A FEW THINGS WORTH</span>
+        <span class="heading-script" data-t="ui.skillsScript">knowing</span>
+      </div>
+      <div id="skills-grid" class="skills-grid"></div>
+
+      <div class="languages-wrap">
+        <h3 class="skills-group-title" data-t="ui.languagesLabel">Languages</h3>
+        <div id="languages-bars" class="languages-bars"></div>
+      </div>
+
+      <div class="marquee-wrap" aria-hidden="true">
+        <div class="marquee-track" id="marquee-track"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     TEAM TILES (id="team")
+══════════════════════════════════════════════════════════ -->
+<section id="team" class="section-team">
+  <div class="container">
+    <div class="section-heading">
+      <span class="heading-serif" data-t="ui.teamSerif">WHAT I BRING TO A</span>
+      <span class="heading-script" data-t="ui.teamScript">team</span>
+    </div>
+    <div id="team-grid" class="team-grid"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     EXPERIENCE (id="experience")
+══════════════════════════════════════════════════════════ -->
+<section id="experience" class="section-experience">
+  <div class="container">
+    <div class="section-heading">
+      <span class="heading-serif" data-t="ui.expSerif">WHERE I'VE</span>
+      <span class="heading-script" data-t="ui.expScript">worked.</span>
+    </div>
+
+    <h3 class="exp-subheading" data-t="ui.expPaidLabel">Paid Experience</h3>
+    <div id="exp-paid" class="timeline"></div>
+
+    <h3 class="exp-subheading exp-subheading--lead" data-t="ui.expLeadLabel">Leadership &amp; Volunteering</h3>
+    <div id="exp-lead" class="timeline timeline--lead"></div>
+
+    <h3 class="exp-subheading" data-t="ui.expEduLabel">Education</h3>
+    <div id="exp-edu" class="timeline"></div>
+
+    <h3 class="exp-subheading" data-t="ui.expCertLabel">Certifications</h3>
+    <div id="exp-certs" class="certs-wrap"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     TESTIMONIAL (id="testimonial")
+══════════════════════════════════════════════════════════ -->
+<section id="testimonial" class="section-testimonial" hidden>
+  <div class="container">
+    <figure class="testimonial-figure">
+      <svg class="quote-mark" aria-hidden="true" width="60" height="48" viewBox="0 0 60 48">
+        <text x="0" y="44" font-family="'Pinyon Script', cursive" font-size="72" fill="var(--burgundy)">"</text>
+      </svg>
+      <blockquote class="testimonial-quote" data-t="testimonial.quote"></blockquote>
+      <figcaption class="testimonial-name" data-t="testimonial.name"></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     CONTACT (id="contact")
+══════════════════════════════════════════════════════════ -->
+<section id="contact" class="section-contact">
+  <div class="container">
+    <p  class="contact-eyebrow"  data-t="contact.eyebrow">if you've made it this far...</p>
+    <div class="section-heading section-heading--light">
+      <span class="heading-serif" data-t="ui.contactSerif">LET'S ACTUALLY</span>
+      <span class="heading-script heading-script--gold" data-t="ui.contactScript">talk.</span>
+    </div>
+    <p class="contact-body" data-t="contact.bodyText">Open to marketing, social media and brand roles in London, Brighton and the South East, or remote.</p>
+    <div class="contact-btns">
+      <a id="contact-email-btn" class="btn btn-contact" href="#" data-t="contact.emailLabel">Email me</a>
+      <a id="contact-li-btn"    class="btn btn-contact" href="#" target="_blank" rel="noopener" data-t="contact.linkedinLabel">LinkedIn</a>
+      <a id="contact-cv-btn"    class="btn btn-contact" href="#" target="_blank" rel="noopener" data-t="contact.cvLabel">Download CV</a>
+    </div>
+    <div class="email-display">
+      <span id="email-text">lfgbarzanallana@gmail.com</span>
+      <button class="btn btn-outline-sm" id="copy-email" data-t="contact.copyLabel">Copy</button>
+    </div>
+  </div>
+  <footer class="site-footer">
+    <span data-t="contact.footer">© 2026 Luisa Garcia-B. · Guatemala → London</span>
+    <a href="#home" data-t="contact.backToTop">Back to top ↑</a>
+  </footer>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     LIGHTBOX
+══════════════════════════════════════════════════════════ -->
+<div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+  <button class="lightbox-close" id="lb-close" aria-label="Close">✕</button>
+  <button class="lightbox-prev"  id="lb-prev"  aria-label="Previous">‹</button>
+  <button class="lightbox-next"  id="lb-next"  aria-label="Next">›</button>
+  <div class="lightbox-inner">
+    <img id="lb-img" src="" alt="">
+  </div>
+</div>
+
+<!-- Toast notification -->
+<div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+<script src="content.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
