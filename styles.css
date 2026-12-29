@@ -903,7 +903,7 @@ section { overflow: hidden; }
   box-shadow: 0 8px 32px rgba(0,0,0,.12);
   border-radius: 2px;
 }
-.polaroid .img-wrap img { position: static; width: 100%; height: auto; object-fit: cover; }
+.polaroid .img-wrap img { position: static; width: 100%; height: auto; display: block; }
 
 .about-statement {
   font-family: var(--ff-serif); font-style: italic;

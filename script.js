@@ -98,6 +98,11 @@ function renderCaseStudies() {
   const grid = document.getElementById('case-grid');
   if (!grid) return;
   grid.innerHTML = '';
+  const block = (cs, key, es, en) => !cs[key] ? '' : `
+        <div class="case-block">
+          <div class="case-block-label">${cs.labels && cs.labels[key] ? renderVal(cs.labels[key]) : (currentLang === 'es' ? es : en)}</div>
+          <div class="case-block-text">${renderVal(cs[key])}</div>
+        </div>`;
   CONTENT.caseStudies.forEach((cs, i) => {
     const card = document.createElement('div');
     card.className = 'case-card fade-up';
@@ -122,21 +127,12 @@ function renderCaseStudies() {
       <p class="case-context">${renderVal(cs.context)}</p>
       ${esNote}
       <div class="case-tags">${tags}</div>
-      <div class="case-block">
-        <div class="case-block-label">${currentLang === 'es' ? 'PROBLEMA' : 'PROBLEM'}</div>
-        <div class="case-block-text">${renderVal(cs.problem)}</div>
-      </div>
+      ${block(cs, 'problem', 'PROBLEMA', 'PROBLEM')}
       <button class="case-toggle" aria-expanded="false">${currentLang === 'es' ? 'Leer más' : 'Read more'}</button>
       <div class="case-expanded">
-        <div class="case-block">
-          <div class="case-block-label">${currentLang === 'es' ? 'QUÉ HICE' : 'WHAT I DID'}</div>
-          <div class="case-block-text">${renderVal(cs.whatIDid)}</div>
-        </div>
-        <div class="case-block">
-          <div class="case-block-label">${currentLang === 'es' ? 'RESULTADO' : 'RESULT'}</div>
-          <div class="case-block-text">${renderVal(cs.result)}</div>
-        </div>
-        <div class="case-images">${thumbs}</div>
+        ${block(cs, 'whatIDid', 'QUÉ HICE', 'WHAT I DID')}
+        ${block(cs, 'result', 'RESULTADO', 'RESULT')}
+              <div class="case-images">${thumbs}</div>
         ${linkBtn}
       </div>`;
 
@@ -208,13 +204,19 @@ function renderDataProjects() {
     const card = document.createElement('div');
     card.className = 'data-card fade-up';
     const tools = (p.tools || []).map(t => `<span class="data-tool-chip">${t}</span>`).join('');
-    const imgHtml = `<div class="data-img" role="button" tabindex="0" aria-label="View ${tt(p.imageAlt)}">
-      <div class="img-wrap" data-file="${p.image}" style="padding-top:56.25%;">
-        <img src="images/${p.image}" alt="${tt(p.imageAlt)}" loading="lazy">
-      </div></div>`;
+    const pics = p.images || (p.image ? [p.image] : []);
+    const imgHtml = pics.map((f, k) => `<div class="data-img" data-idx="${k}" role="button" tabindex="0" aria-label="View ${tt(p.imageAlt)}">
+      <div class="img-wrap" data-file="${f}" style="padding-top:56.25%;">
+        <img src="images/${f}" alt="${tt(p.imageAlt)}" loading="lazy">
+      </div></div>`).join('');
+    const imgsBlock = pics.length > 1
+      ? `<div class="data-imgs" style="display:grid;grid-template-columns:repeat(${pics.length},1fr);gap:8px;">${imgHtml}</div>`
+      : imgHtml;
     card.innerHTML = `
       <div class="data-tools">${tools}</div>
       <div class="data-title">${renderVal(p.title)}</div>
+      ${p.esNote ? `<div class="case-es-note"><span class="case-es-badge">ES</span> ${renderVal(p.esNote)}</div>` : ''}
+      ${p.ndaNote ? `<div class="case-es-note"><span class="case-es-badge">NDA</span> ${renderVal(p.ndaNote)}</div>` : ''}
       <div class="data-mini-chart" aria-hidden="true">${makeMiniChart(i)}</div>
       <div>
         <div class="data-block-label">${currentLang === 'es' ? 'PREGUNTA' : 'THE QUESTION'}</div>
@@ -228,9 +230,9 @@ function renderDataProjects() {
         <div class="data-block-label">${currentLang === 'es' ? 'IMPACTO' : 'IMPACT'}</div>
         <div class="data-block-text">${renderVal(p.impact)}</div>
       </div>
-      ${imgHtml}`;
+      ${imgsBlock}`;
 
-    card.querySelector('.data-img').addEventListener('click', () => openLightbox([`images/${p.image}`], 0));
+    card.querySelectorAll('.data-img').forEach(el => el.addEventListener('click', () => openLightbox(pics.map(f => `images/${f}`), +el.dataset.idx)));
     card.querySelectorAll('.img-wrap img').forEach(img => handleImgPlaceholder(img));
     grid.appendChild(card);
   });
@@ -1196,13 +1198,21 @@ function renderCollageDesktop(stage) {
     imgWrap.style.width  = '100%';
     imgWrap.style.paddingTop = '125%';
 
-    const img = document.createElement('img');
-    img.src = `images/${item.file}`;
-    img.alt = item.file;
-    img.loading = 'lazy';
-    handleImgPlaceholder(img);
+    let media;
+    if (item.file.endsWith('.mp4')) {
+      media = document.createElement('video');
+      media.src = `images/${item.file}`;
+      media.autoplay = true; media.loop = true; media.muted = true; media.playsInline = true;
+      media.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;object-fit:cover;';
+    } else {
+      media = document.createElement('img');
+      media.src = `images/${item.file}`;
+      media.alt = item.file;
+      media.loading = 'lazy';
+      handleImgPlaceholder(media);
+    }
 
-    imgWrap.appendChild(img);
+    imgWrap.appendChild(media);
     frame.appendChild(imgWrap);
 
     const handle = document.createElement('div');
@@ -1239,13 +1249,21 @@ function renderCollageMobile(stage) {
     imgWrap.style.width = '168px';
     imgWrap.style.paddingTop = '125%';
 
-    const img = document.createElement('img');
-    img.src = `images/${item.file}`;
-    img.alt = item.file;
-    img.loading = 'lazy';
-    handleImgPlaceholder(img);
+    let media;
+    if (item.file.endsWith('.mp4')) {
+      media = document.createElement('video');
+      media.src = `images/${item.file}`;
+      media.autoplay = true; media.loop = true; media.muted = true; media.playsInline = true;
+      media.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;object-fit:cover;';
+    } else {
+      media = document.createElement('img');
+      media.src = `images/${item.file}`;
+      media.alt = item.file;
+      media.loading = 'lazy';
+      handleImgPlaceholder(media);
+    }
 
-    imgWrap.appendChild(img);
+    imgWrap.appendChild(media);
     frame.appendChild(imgWrap);
     stage.appendChild(frame);
   });
