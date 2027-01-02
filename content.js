@@ -9,8 +9,8 @@ const CONTENT = {
   // ── SITE-WIDE ──────────────────────────────────────────────────
   // Title, description, contact links, file paths used across the whole site
   site: {
-    title: { en: "Luisa Garcia-B. | Marketing & Social Media Executive", es: "Luisa Garcia-B. | Ejecutiva de Marketing y Redes Sociales" },
-    description: { en: "London-based marketing and social media executive. Content strategy, copywriting and social media, backed by data. Bilingual English/Spanish.", es: "Ejecutiva de marketing y redes sociales basada en Londres. Estrategia de contenidos, copywriting y redes sociales, respaldados por datos. Bilingüe inglés/español." },
+    title: { en: "Luisa Garcia-B. | Digital Marketing Executive", es: "Luisa Garcia-B. | Ejecutiva de Marketing Digital" },
+    description: { en: "UK-based digital marketing executive. Content strategy, copywriting and social media, backed by data. Bilingual English/Spanish.", es: "Ejecutiva de marketing digital basada en el Reino Unido. Estrategia de contenidos, copywriting y redes sociales, respaldados por datos. Bilingüe inglés/español." },
     name: "Luisa Garcia-B.",
     email: "lfgbarzanallana@gmail.com",
     linkedin: "https://www.linkedin.com/in/luisa-garcia-b-way",
@@ -48,9 +48,9 @@ const CONTENT = {
     nameLabel:     { en: "NAME",     es: "NOMBRE"    },
     name:          "Luisa Garcia-B.",
     roleLabel:     { en: "ROLE",     es: "ROL"       },
-    role:          { en: "Marketing & Social Media Executive", es: "Ejecutiva de Marketing y Redes Sociales" },
+    role:          { en: "Digital Marketing Executive", es: "Ejecutiva de Marketing Digital" },
     locationLabel: { en: "LOCATION", es: "UBICACIÓN" },
-    location:      { en: "London, UK", es: "Londres, UK" },
+    location:      { en: "Crawley, UK", es: "Crawley, UK" },
     openToWork:    { en: "Open to work", es: "Buscando trabajo" },
     headshotFile:  "headshot.jpg",
     headshotAlt:   { en: "Luisa Garcia-B.", es: "Luisa Garcia-B." },
@@ -92,7 +92,7 @@ const CONTENT = {
       tags:    ["Instagram","LinkedIn","Copywriting",{ en:"Content calendar",es:"Calendario de contenidos" },"Design","Canva"],
       problem:  { en: "A brand-new club with no audience, no budget and no marketing team.", es: "Un club completamente nuevo sin audiencia, sin presupuesto y sin equipo de marketing." },
       whatIDid: { en: "Planned the content calendar; wrote all the copy; designed posts, posters and newsletters in Canva; ran LinkedIn and Instagram; wrote the weekly newsletter; promoted career events and bootcamps.", es: "Planifiqué el calendario de contenidos; redacté todo el copy; diseñé posts, pósters y newsletters en Canva; gestioné LinkedIn e Instagram; escribí el newsletter semanal; promocioné eventos de carrera y bootcamps." },
-      result:   { en: "150 LinkedIn followers, Instagram followers up 32.7% in 30 days, and 60 Career Toolkits delivered.", es: "150 seguidores en LinkedIn, seguidores de Instagram +32.7% en 30 días y 60 Career Toolkits entregados." },
+      result:   { en: "150 LinkedIn followers, Instagram followers up 32.7%, and 61 Career Toolkits delivered.", es: "150 seguidores en LinkedIn, seguidores de Instagram +32.7% y 61 Career Toolkits entregados." },
       images:  ["cc-post-1.jpg","cc-post-2.jpg","cc-post-3.jpg","cc-calendar.jpg"],
       linkLabel: { en: "See the Instagram", es: "Ver Instagram" },
       link:    "https://www.instagram.com/cc.careerconnect",
@@ -101,11 +101,11 @@ const CONTENT = {
       number:  "02",
       title:   { en: "By Natalia Nutrición: social media for a nutrition clinic", es: "By Natalia Nutrición: redes sociales para una clínica de nutrición" },
       context: { en: "Nutrition clinic · Guatemala · Remote · Nov 2026–present", es: "Clínica de nutrición · Guatemala · Remoto · Nov 2026–presente" },
-      esNote:  { en: "Content written in Spanish for a Guatemalan audience – managed remotely from London.", es: "Contenido redactado en español para audiencia guatemalteca, gestionado en remoto desde Londres." },
+      esNote:  { en: "Content written in Spanish for a Guatemalan audience – managed remotely from the UK.", es: "Contenido redactado en español para audiencia guatemalteca, gestionado en remoto desde el Reino Unido." },
       tags:    ["Instagram",{ en:"Spanish copywriting",es:"Copywriting en español" },{ en:"Content calendar",es:"Calendario de contenidos" },"Design","Canva","Remote"],
       problem:  { en: "Inconsistent posting, no clear visual identity, wanted to reach new patients.", es: "Publicaciones inconsistentes, sin identidad visual clara, quería alcanzar nuevos pacientes." },
       whatIDid: { en: "Plan the monthly content calendar; write captions and copy in Spanish; design the posts in Canva; keep the visual style consistent.", es: "Planificar el calendario de contenidos mensual; redactar copies y textos en español; diseñar los posts en Canva; mantener el estilo visual coherente." },
-      result:   { en: "Within weeks of the first posts at the end of November: 8,395 views in 30 days (+356%), 816 viewers (+392%), new followers and new patients coming in.", es: "A las pocas semanas de los primeros posts a finales de noviembre: 8,395 vistas en 30 días (+356%), 816 espectadores (+392%), nuevos seguidores y nuevas pacientes llegando a consulta." },
+      result:   { en: "Within weeks of the first posts at the end of November: 8,395 views in 30 days (+356%), 816 viewers (+392%), new followers and two new patients in the first month.", es: "A las pocas semanas de los primeros posts a finales de noviembre: 8,395 vistas en 30 días (+356%), 816 espectadores (+392%), nuevos seguidores y dos nuevas pacientes en el primer mes." },
       images:  ["nat-post-1.jpg","nat-post-2.jpg","nat-post-3.jpg","nat-post-4.jpg","nat-brand-1.jpg","nat-calendar.jpg"],
       linkLabel: { en: "See the Instagram", es: "Ver Instagram" },
       link:    "https://www.instagram.com/bynatalianutricion",
@@ -118,7 +118,7 @@ const CONTENT = {
       tags:    [{ en:"Brand voice",es:"Voz de marca" },"Copywriting","Templates","Canva"],
       problem:  { en: "Several people posting, with no consistent look or tone.", es: "Varias personas publicando sin un estilo o tono coherente." },
       whatIDid: { en: "Defined the tone of voice, built Canva templates, and set colour and type rules for the club.", es: "Definí la voz de marca, creé plantillas en Canva y establecí las reglas de color y tipografía del club." },
-      result:   { en: "Increased attendance to events and professionals invited to share with the community.", es: "Mayor asistencia a los eventos y profesionales invitados a compartir con la comunidad." },
+      result:   { en: "Increased event attendance by around 33% and professionals invited to share with the community.", es: "Asistencia a eventos un 33% mayor aproximadamente y profesionales invitados a compartir con la comunidad." },
       images:  ["cc-post-4.jpg","cc-post-5.jpg"],
       link:    null,
     },
@@ -140,9 +140,9 @@ const CONTENT = {
       context: { en: "Digital agency · Guatemala City · Trainee → Junior Marketing Specialist · Aug 2022–May 2023", es: "Agencia digital · Ciudad de Guatemala · Trainee → Junior Marketing Specialist · Ago 2022–May 2023" },
       esNote:  false,
       tags:    ["Meta Ads","Google Ads","HubSpot","Dashboards","Reporting"],
-      problem:  { en: "3–4 client accounts (tech, real estate, nonprofits) needed clear, regular reporting on ROI, budget and campaign performance.", es: "3–4 cuentas de clientes necesitaban reportes claros y regulares sobre ROI, presupuesto y rendimiento de campañas." },
+      problem:  { en: "3–4 client accounts (home security, real estate, nonprofits) needed clear, regular reporting on ROI, budget and campaign performance.", es: "3–4 cuentas de clientes (seguridad para el hogar, inmobiliaria, ONGs) necesitaban reportes claros y regulares sobre ROI, presupuesto y rendimiento de campañas." },
       whatIDid: { en: "Helped build and track campaigns; designed and maintained weekly dashboards in Google Ads, Meta Business Suite and HubSpot CRM; turned results into recommendations for each client.", es: "Ayudé a construir y seguir campañas; diseñé y mantuve dashboards semanales en Google Ads, Meta Business Suite y HubSpot CRM; convertí resultados en recomendaciones para cada cliente." },
-      result:   { en: "Data-backed insights that improved engagement and cost efficiency across accounts.", es: "Insights basados en datos que mejoraron el engagement y la eficiencia de costes en las cuentas." },
+      result:   { en: "Weekly recommendations and competitor analysis that clients used to decide their next campaign steps.", es: "Recomendaciones semanales y análisis de competencia que los clientes usaron para decidir sus siguientes pasos de campaña." },
       images:  [],
       link:    null,
     },
@@ -209,8 +209,8 @@ const CONTENT = {
   // ── NUMBERS BAND ───────────────────────────────────────────────
   // The 4 big stats on the burgundy band. Set value to "[ADD]" until you have the number.
   numbers: [
-    { value: "150", suffix: "",  label: { en: "LinkedIn followers for CareerConnect, plus Instagram followers up 32.7% in 30 days", es: "seguidores en LinkedIn para CareerConnect, y seguidores de Instagram +32.7% en 30 días" } },
-    { value: "60",  suffix: "",  label: { en: "Career Toolkits delivered to students (CareerConnect)", es: "Career Toolkits entregados a estudiantes (CareerConnect)" } },
+    { value: "150", suffix: "",  label: { en: "LinkedIn followers for CareerConnect, plus Instagram followers up 32.7%", es: "seguidores en LinkedIn para CareerConnect, y seguidores de Instagram +32.7%" } },
+    { value: "61",  suffix: "",  label: { en: "Career Toolkits delivered to students (CareerConnect)", es: "Career Toolkits entregados a estudiantes (CareerConnect)" } },
     { value: "3–4",   suffix: "",  label: { en: "client accounts reported on every week (MAS Digital)", es: "cuentas de clientes con reporte semanal (MAS Digital)" } },
     { value: "20",    suffix: "%", label: { en: "less reporting time after I built a KPI tracking system (Autos & Casas de Guate)", es: "menos tiempo de reporting tras crear un sistema de seguimiento de KPIs (Autos & Casas de Guate)" } },
   ],
@@ -316,7 +316,7 @@ const CONTENT = {
   // 6 flip tiles in the WHAT I BRING section
   team: [
     { title: { en:"Creative + analytical",    es:"Creativa + analítica"      }, proof: { en:"I design the post, write the copy, then check the analytics in R or Excel. No hand-off needed.", es:"Diseño el post, escribo el copy y luego compruebo las analíticas en R o Excel. Sin delegación." }, icon: "brain"   },
-    { title: { en:"Bilingual & cross-cultural",es:"Bilingüe y multicultural" }, proof: { en:"Native Spanish, fluent English. Managing a Guatemalan clinic's Spanish content from London right now.", es:"Español nativo, inglés fluido. Ahora mismo gestionando el contenido en español de una clínica guatemalteca desde Londres." }, icon: "globe"   },
+    { title: { en:"Bilingual & cross-cultural",es:"Bilingüe y multicultural" }, proof: { en:"Native Spanish, fluent English. Managing a Guatemalan clinic's Spanish content from the UK right now.", es:"Español nativo, inglés fluido. Ahora mismo gestionando el contenido en español de una clínica guatemalteca desde el Reino Unido." }, icon: "globe"   },
     { title: { en:"Builder from zero",         es:"Constructora desde cero"  }, proof: { en:"Launched a company's first digital presence and co-founded a student club's whole comms function.", es:"Lancé la primera presencia digital de una empresa y cofundé toda la función de comunicaciones de un club estudiantil." }, icon: "rocket"  },
     { title: { en:"Organised",                 es:"Organizada"               }, proof: { en:"Content calendars, weekly reporting for 3–4 client accounts and two club marketing roles at once.", es:"Calendarios de contenidos, reportes semanales para 3–4 cuentas y dos roles de marketing de clubs a la vez." }, icon: "calendar"},
     { title: { en:"Commercial sense",          es:"Visión comercial"         }, proof: { en:"MFin with Distinction: I think about budgets, ROI and cost per result, not just likes.", es:"MFin con Distinción: pienso en presupuestos, ROI y coste por resultado, no solo en likes." }, icon: "chart"   },
@@ -357,7 +357,7 @@ const CONTENT = {
         type:    null,
         company: "MAS Digital",
         location:{ en:"Guatemala City",es:"Ciudad de Guatemala" },
-        desc:    { en:"Campaign tracking and weekly performance dashboards (Google Ads, Meta Business Suite, HubSpot CRM) for 3–4 client accounts in tech, real estate and nonprofits.", es:"Seguimiento de campañas y dashboards de rendimiento semanales para 3–4 cuentas de clientes en tecnología, inmobiliaria y ONGs." },
+        desc:    { en:"Campaign tracking and weekly performance dashboards (Google Ads, Meta Business Suite, HubSpot CRM) for 3–4 client accounts in home security, real estate and nonprofits.", es:"Seguimiento de campañas y dashboards de rendimiento semanales para 3–4 cuentas de clientes en seguridad para el hogar, inmobiliaria y ONGs." },
       },
     ],
     leadership: [
@@ -394,7 +394,7 @@ const CONTENT = {
     ],
     education: [
       { dates: "2025–2026", degree: { en:"MFin, Master of Finance",es:"MFin, Máster en Finanzas" }, school: { en:"Hult International Business School, London",es:"Hult International Business School, Londres" }, grade: { en:"Distinction",es:"Matrícula de Honor" } },
-      { dates: "2021–2025", degree: { en:"Bachelor's in International Marketing & Business Analytics",es:"Licenciatura en Marketing Internacional y Analítica de Negocios" }, school: "Universidad del Valle de Guatemala", grade: { en:"First Class Honours (Summa Cum Laude)",es:"Sobresaliente (Summa Cum Laude)" } },
+      { dates: "2021–2025", degree: { en:"Bachelor's in International Marketing & Business Analytics",es:"Licenciatura en Marketing Internacional y Analítica de Negocios" }, school: "Universidad del Valle de Guatemala", grade: { en:"Summa Cum Laude",es:"Summa Cum Laude" } },
     ],
     certifications: [
       { en:"Investment Banking: M&A and Initial Public Offerings · University of Illinois Urbana-Champaign", es:"Banca de inversión: fusiones y adquisiciones y OPIs · University of Illinois Urbana-Champaign" },
